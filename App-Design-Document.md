@@ -70,35 +70,35 @@ Users, posts
 
 #### Week 1
 _planning your app_
-* [goals for the week:]
-- Set up a Parse server for Galleree
-- Make home screen
-- Make upload screen
+goals for the week:
+* Set up a Parse server for Galleree
+* Make home screen
+* Make upload screen
 
 #### Week 2
 _finishing a usable build_
-* [goals for the week, should be finishing a usable app]
-- Add timeline feature
+goals for the week, should be finishing a usable app:
+* Add timeline feature
 
 #### Week 3
-* [goals for the week]
-- Finish basic MVP
+goals for the week:
+* Finish basic MVP
 
 #### Week 4
-* [goals for the week, should be finishing all core features]
-- Add search feature
-- Add bookmark feature?
+goals for the week, should be finishing all core features:
+* Add search feature
+* Add bookmark feature?
 
 #### Week 5
 _starting the polish_
-* [goals for the week]
-- Design icon
-- Error check
-- Work on app layout
+goals for the week:
+* Design icon
+* Error check
+* Work on app layout
 
 #### Week 6
 _submitting to the App Store_
-* [goals for the week, should be finishing the polish -- demo day on Saturday!]
-- Finish app!
+goals for the week, should be finishing the polish -- demo day on Saturday!:
+* Finish app!
 
 [Back to top ^](#)
