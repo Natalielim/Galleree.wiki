@@ -20,15 +20,15 @@
 ### App Design
 
 #### Objective
-[explain the goal of the app]
+[explain the goal of the app]  
 The objective of Galleree is to have a place where you can easily upload and view projects you have done
 
 #### Audience
-[who is this app targeting?]
+[who is this app targeting?]  
 People who have projects/achievements they would like to document easily
 
 #### Experience
-[how will your users interact with this app?]
+[how will your users interact with this app?]  
 Upload their thing and view it on a timeline
 
 [Back to top ^](#)
@@ -38,7 +38,7 @@ Upload their thing and view it on a timeline
 ### Technical
 
 #### Screens
-* [list the different screens used in the app]
+* [list the different screens used in the app]  
 Home, Timeline, Upload
 
 #### External services
@@ -46,19 +46,19 @@ Home, Timeline, Upload
 
 #### Views, View Controllers, and other Classes
 * Views
-  * [list all views you will need]
+  * [list all views you will need]  
 Timeline, Add caption
 
 * View Controllers
-  * [list all view controllers you will need]
+  * [list all view controllers you will need]  
 Home, Upload
 
 * Other Classes
-  * [list any other classes you will need]
+  * [list any other classes you will need]  
 Time class
 
 #### Data models
-* [list all Parse data models your app will need]
+* [list all Parse data models your app will need]  
 Users, posts
 
 [Back to top ^](#)
