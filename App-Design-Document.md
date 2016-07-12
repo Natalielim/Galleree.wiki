@@ -69,36 +69,37 @@ Users, posts
 [The overall milestones of first usable build, core features, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
 
 #### Week 1
-_planning your app_
+_planning your app_  
 goals for the week:
 * Set up a Parse server for Galleree
 * Make home screen
 * Make upload screen
 
 #### Week 2
-_finishing a usable build_
-goals for the week, should be finishing a usable app:
+_finishing a usable build_  
+goals for the week:
 * Add timeline feature
 
 #### Week 3
-goals for the week:
+goals for the week:  
 * Finish basic MVP
 
 #### Week 4
-goals for the week, should be finishing all core features:
+_finishing all core features_  
+goals for the week:  
 * Add search feature
 * Add bookmark feature?
 
 #### Week 5
-_starting the polish_
+_starting the polish_  
 goals for the week:
 * Design icon
 * Error check
 * Work on app layout
 
-#### Week 6
-_submitting to the App Store_
-goals for the week, should be finishing the polish -- demo day on Saturday!:
+#### Week 6 - demo day on Saturday!
+_submitting to the App Store_  
+goals for the week:
 * Finish app!
 
 [Back to top ^](#)
