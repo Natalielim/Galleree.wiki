@@ -20,13 +20,16 @@
 ### App Design
 
 #### Objective
-[The objective of Galleree is to have a place where you can easily upload and view projects you have done]
+[explain the goal of the app]
+The objective of Galleree is to have a place where you can easily upload and view projects you have done
 
 #### Audience
-[People who have projects/achievements they would like to document easily]
+[who is this app targeting?]
+People who have projects/achievements they would like to document easily
 
 #### Experience
-[Upload their thing and view it on a timeline]
+[how will your users interact with this app?]
+Upload their thing and view it on a timeline
 
 [Back to top ^](#)
 
@@ -35,7 +38,8 @@
 ### Technical
 
 #### Screens
-* [Home(timeline), Upload project]
+* [list the different screens used in the app]
+Home, Timeline, Upload
 
 #### External services
 * [list which APIs or external services will your app use?]
@@ -43,13 +47,19 @@
 #### Views, View Controllers, and other Classes
 * Views
   * [list all views you will need]
+Timeline, Add caption
+
 * View Controllers
   * [list all view controllers you will need]
+Home, Upload
+
 * Other Classes
   * [list any other classes you will need]
+Time class
 
 #### Data models
 * [list all Parse data models your app will need]
+Users, posts
 
 [Back to top ^](#)
 
@@ -60,26 +70,35 @@
 
 #### Week 1
 _planning your app_
-* [goals for the week:
+* [goals for the week:]
 - Set up a Parse server for Galleree
-- Start implementing features]
+- Make home screen
+- Make upload screen
 
 #### Week 2
 _finishing a usable build_
 * [goals for the week, should be finishing a usable app]
+- Add timeline feature
 
 #### Week 3
 * [goals for the week]
+- Finish basic MVP
 
 #### Week 4
 * [goals for the week, should be finishing all core features]
+- Add search feature
+- Add bookmark feature?
 
 #### Week 5
 _starting the polish_
 * [goals for the week]
+- Design icon
+- Error check
+- Work on app layout
 
 #### Week 6
 _submitting to the App Store_
 * [goals for the week, should be finishing the polish -- demo day on Saturday!]
+- Finish app!
 
 [Back to top ^](#)
