@@ -20,13 +20,13 @@
 ### App Design
 
 #### Objective
-[explain the goal of this app]
+[The objective of Galleree is to have a place where you can easily upload and view projects you have done]
 
 #### Audience
-[who is this app targeting?]
+[People who have projects/achievements they would like to document easily]
 
 #### Experience
-[how will your users interact with this app?]
+[Upload their thing and view it on a timeline]
 
 [Back to top ^](#)
 
@@ -35,7 +35,7 @@
 ### Technical
 
 #### Screens
-* [list the different screens used in the app]
+* [Home(timeline), Upload project]
 
 #### External services
 * [list which APIs or external services will your app use?]
@@ -59,8 +59,10 @@
 [The overall milestones of first usable build, core features, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
 
 #### Week 1
-_planing your app_
-* [goals for the week]
+_planning your app_
+* [goals for the week:
+- Set up a Parse server for Galleree
+- Start implementing features]
 
 #### Week 2
 _finishing a usable build_
