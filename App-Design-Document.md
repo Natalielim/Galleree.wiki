@@ -21,15 +21,15 @@
 
 #### Objective
 [explain the goal of the app]  
-The objective of Galleree is to have a place where you can easily upload and view projects you have done
+The objective of Galleree is to have a place where you can easily upload and view projects you have done. 
 
 #### Audience
 [who is this app targeting?]  
-People who have projects/achievements they would like to document easily
+This app is targeting people who have projects/achievements they would like to document easily, probably from middle school to high school/college.
 
 #### Experience
 [how will your users interact with this app?]  
-Upload their thing and view it on a timeline
+A user would upload their projects and view it on a timeline.
 
 [Back to top ^](#)
 
