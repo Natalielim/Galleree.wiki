@@ -21,7 +21,7 @@
 
 #### Objective
 [explain the goal of the app]  
-The objective of Galleree is to have a place where you can easily upload and view projects you have done. 
+The objective of Galleree is to have a place where you can easily upload your projects to create an online portfolio. 
 
 #### Audience
 [who is this app targeting?]  
@@ -29,7 +29,7 @@ This app is targeting people who have projects/achievements they would like to d
 
 #### Experience
 [how will your users interact with this app?]  
-A user would upload their projects and view it on a timeline.
+A user would upload their projects and view it on a timeline. They would also have a short bio if they need to show anyone their portfolio.
 
 [Back to top ^](#)
 
@@ -51,11 +51,10 @@ Timeline, Add caption
 
 * View Controllers
   * [list all view controllers you will need]  
-Home, Upload
+Home, Upload post
 
 * Other Classes
   * [list any other classes you will need]  
-Time class
 
 #### Data models
 * [list all Parse data models your app will need]  
